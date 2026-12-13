@@ -5,7 +5,7 @@
 
 ## 1. Project Overview
 This project presents a questionnaire-based research dashboard developed to analyze students' opinions about the transition from a bi-semester system to a tri-semester system.
-https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%202.png
+dashboard interaction <a href="https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%202.png">view dashboard</a>
 https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%203.png
 
 
