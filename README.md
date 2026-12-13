@@ -27,10 +27,11 @@ The analysis uses the responses collected through the research questionnaire. Th
 ## 4. Dashboard Features
 The dashboard contains five main sections:
 
-https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%204.png
-https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%205.png
-https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%206.png
-https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%207.png
+-Dashboard Interaction <a href="https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%204.png">View Dashboard</a>
+
+-Dashboard Interaction <a href="https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%205.png">View Dashboard</a>
+-Dashboard Interaction <a href="https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%206.png">View Dashboard</a>
+-Dashboard Interaction <a href="https://github.com/abirhossen242-58-016/tri-semester-system-research-dashboard/blob/main/newplot%207.png">View Dashboard</a>
 
 1. **Overview:** Displays response summaries and agreement percentages.
 2. **Demographics:** Presents respondent information by academic year, age group, location, and university.
